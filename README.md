@@ -19,15 +19,6 @@ The first command reports that the log is empty. The second records the
 food, portion, and local time. The third reads the meal back from disk in a
 new run of the program.
 
-## Set up the OpenAI API
-
-1. Sign in to the [API platform](https://platform.openai.com/).
-2. Check your [API billing settings](https://platform.openai.com/settings/organization/billing/overview)
-   and set up billing if needed. API billing is separate from your ChatGPT
-   subscription.
-3. Create a key on the [API Keys page](https://platform.openai.com/api-keys).
-   Paste it only at the hidden prompt below in your terminal.
-
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
