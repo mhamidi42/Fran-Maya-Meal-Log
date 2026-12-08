@@ -20,15 +20,15 @@ food, portion, and local time. The third reads the meal back from disk in a
 new run of the program.
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install openai
-read -r -s -p 'OpenAI API key: ' OPENAI_API_KEY
-printf '\n'
-export OPENAI_API_KEY
-python fran.py --carnet essai-chat.json chat
-```
+# Install Ollama in WSL if it is not already installed
+curl -fsSL https://ollama.com/install.sh | sh
 
+# Download the model used by Fran
+ollama pull qwen3:4b
+
+# Start Fran with a test meal log
+python3 fran.py --meal-log essai-chat.json chat
+```
 The environment variable is available in this terminal until you close it.
 Chat mode uses `qwen3:4b` by default. You can set `FRAN_MODEL` to use
 another model that supports function calling.
