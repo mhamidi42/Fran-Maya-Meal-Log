@@ -1,5 +1,3 @@
-"""Fran, Maya's meal log."""
-
 import argparse
 from datetime import datetime
 from http.client import HTTPConnection, HTTPException
